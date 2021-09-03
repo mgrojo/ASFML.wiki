@@ -1,8 +1,20 @@
 Welcome to the ASFML wiki!
 
-## Steps to create a new release
+## Documentation for users
+Available resources:
+* [API documentation for ASFML](https://mgrojo.github.io/ASFML/doc/).
+* [Tutorials for SFML](https://www.sfml-dev.org/learn.php) (C++) or CSFML (C) are useful. Applicability to Ada is usually straightforward.
+
+## List of projects using ASFML
+Feel free to add yours!
+* [16 Games](https://github.com/mgrojo/16-Games)
+* [Play 2048](https://github.com/mgrojo/play_2048)
+
+## Notes for developers
+
+Steps to create a new release:
 1. Install the new release in the OS and use `include/generated/check.sh` to get the list of new symbols to import.
-1. Read the release nots for SFML to get an idea of API changes.
+1. Read the release notes for SFML to get an idea of API changes.
 1. Compare the two tags (current bound release and new release) to see differences in header files, for example: https://github.com/SFML/CSFML/compare/2.4...2.5
 1. Run `include/generated/gen.sh` to get the automatically generated specifications.
 1. Merge generated specifications with current ones and edit accordingly.
