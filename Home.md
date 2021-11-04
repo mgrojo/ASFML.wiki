@@ -11,6 +11,7 @@ Feel free to add yours!
 * [Play 2048](https://github.com/mgrojo/play_2048)
 * [pygamer-simulator](https://github.com/Fabien-Chouteau/pygamer-simulator)
 * [Civ-Klon](https://github.com/HonkiTonk/Civ-Klon)
+* [BingAda](https://github.com/jfuica/bingada) (only for sound)
 
 ## Notes for developers
 
