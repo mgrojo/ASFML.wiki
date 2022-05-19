@@ -1,3 +1,5 @@
+![ASFML](https://raw.githubusercontent.com/mgrojo/ASFML/master/images/ASFML_Logo.svg)
+
 Welcome to the ASFML wiki!
 
 ## Documentation for users
