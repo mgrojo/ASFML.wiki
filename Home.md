@@ -7,6 +7,10 @@ Available resources:
 * [API documentation for ASFML](https://mgrojo.github.io/ASFML/doc/).
 * [Tutorials for SFML](https://www.sfml-dev.org/learn.php) (C++) or CSFML (C) are useful. Applicability to Ada is usually straightforward.
 
+## Video-tutorials by users
+### _Build the SFML and CSFML and use it through the ASFML in Ada (Linux)_ by [HonkiTonk](https://github.com/HonkiTonk)
+[![Build the SFML and CSFML and use it through the ASFML in Ada (Linux)](http://img.youtube.com/vi/XkRKcNy32f4/0.jpg)](https://www.youtube.com/watch?v=XkRKcNy32f4 "Build the SFML and CSFML and use it through the ASFML in Ada (Linux)")
+
 ## List of projects using ASFML
 Feel free to add yours!
 * [16 Games](https://github.com/mgrojo/16-Games)
