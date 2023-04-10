@@ -18,8 +18,10 @@ Feel free to add yours!
 * [16 Games](https://github.com/mgrojo/16-Games)
 * [Play 2048](https://github.com/mgrojo/play_2048)
 * [pygamer-simulator](https://github.com/Fabien-Chouteau/pygamer-simulator)
-* [Civ-Klon](https://github.com/HonkiTonk/Civ-Klon)
+* [lvgl-ada-simulator](https://github.com/Fabien-Chouteau/lvgl-ada-simulator)
+* [Honki Tonk's Zivilisationen](https://github.com/HonkiTonk/Honki-Tonks-Zivilisationen)
 * [BingAda](https://github.com/jfuica/bingada) (only for sound)
+* [Quiza](https://github.com/nbrk/quiza)
 
 ## Notes for developers
 
