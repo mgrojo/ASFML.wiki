@@ -22,6 +22,7 @@ Feel free to add yours!
 * [Honki Tonk's Zivilisationen](https://github.com/HonkiTonk/Honki-Tonks-Zivilisationen)
 * [BingAda](https://github.com/jfuica/bingada) (only for sound)
 * [Quiza](https://github.com/nbrk/quiza)
+* [VcAdaSfmlTetris](https://github.com/nguray/VcAdaSfmlTetris)
 
 ## Notes for developers
 
