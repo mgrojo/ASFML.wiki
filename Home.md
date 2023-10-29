@@ -24,6 +24,10 @@ Feel free to add yours!
 * [Quiza](https://github.com/nbrk/quiza)
 * [VcAdaSfmlTetris](https://github.com/nguray/VcAdaSfmlTetris)
 
+## Distributions and indexes including ASFML
+* [Alire](https://alire.ada.dev/crates/asfml)
+* [FreeBSD](https://reviews.freebsd.org/R11:0e5cb2d39a0de284d0f3e75f65c6addc9ebd7265)
+
 ## Notes for developers
 
 Steps to import a new CSFML release:
