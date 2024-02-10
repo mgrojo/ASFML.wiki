@@ -31,14 +31,16 @@ Feel free to add yours!
 
 ## Notes for developers
 
-Steps to import a new CSFML release:
-1. Install the new release in the OS and run `include/generated/check.sh` to get the list of new symbols to import.
-1. Read the release notes for SFML to get an idea of API changes.
-1. Compare the two tags (current bound release and new release) to see differences in header files, for example: https://github.com/SFML/CSFML/compare/2.4...2.5
-1. Run `include/generated/gen.sh` to get the automatically generated specifications.
+Steps to update to a new CSFML release:
+1. Install the new CSFML release.
+1. Change current directory to `include/generated`.
+1. Run `make CSFML_PREFIX=/your/path/to/CSFML check`, in order to get the list of new symbols to import.
+1. Read the release notes for SFML and CSFML to get an idea of API changes.
+1. Compare the two tags (current bound release and new release) to see differences in header files, for example: https://github.com/SFML/CSFML/compare/2.5.2...2.6.0
+1. Run `make CSFML_PREFIX=/your/path/to/CSFML generate` to get the automatically generated specifications.
 1. Merge generated specifications with current ones and edit accordingly.
 1. Update tests if needed.
-1. Repeat until `check.sh` says everything is updated and compile and run tests.
+1. Repeat until `make check` says everything is updated and compile and run tests.
 1. Update version numbers in `include/sf.ads`
-1. Regenerate documentation and update README.
+1. Regenerate documentation and update `README.md`.
 1. Make new release in GitHub and in Alire.
