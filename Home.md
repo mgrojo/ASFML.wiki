@@ -21,11 +21,12 @@ Feel free to add yours!
 * [lvgl-ada-simulator](https://github.com/Fabien-Chouteau/lvgl-ada-simulator)
 * [Honki Tonk's Zivilisationen](https://github.com/HonkiTonk/Honki-Tonks-Zivilisationen)
 * [BingAda](https://github.com/jfuica/bingada) (only for sound)
-* [Quiza](https://github.com/nbrk/quiza)
+* [Quiza](https://github.com/nbrk/quiza) (archived)
+* [qva](https://github.com/nbrk/qva)
 * [VcAdaSfmlTetris](https://github.com/nguray/VcAdaSfmlTetris)
 * [Spaceport](https://github.com/iatearock/spaceport) (unfinished)
 
-## Distributions and indexes, including ASFML
+## Distributions and indexes including ASFML
 * [Alire](https://alire.ada.dev/crates/asfml)
 * [FreeBSD](https://reviews.freebsd.org/R11:0e5cb2d39a0de284d0f3e75f65c6addc9ebd7265)
 
