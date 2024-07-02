@@ -28,7 +28,7 @@ Feel free to add yours!
 
 ## Distributions and indexes including ASFML
 * [Alire](https://alire.ada.dev/crates/asfml)
-* [FreeBSD](https://reviews.freebsd.org/R11:0e5cb2d39a0de284d0f3e75f65c6addc9ebd7265)
+* [FreeBSD](https://www.freshports.org/devel/asfml/)
 
 ## Notes for developers
 
